@@ -1,0 +1,16 @@
+# Секреты и окружение
+.env
+*.env
+!.env.example
+
+# Локальные данные и бэкапы (если вдруг окажутся в папке проекта)
+caddy_data/
+caddy_config/
+db_data/
+nextcloud_data/
+*.tar.gz
+*.sql
+
+# Системный мусор
+.DS_Store
+Thumbs.db
